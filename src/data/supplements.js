@@ -1,0 +1,73 @@
+export const supplements = [
+  {
+    name: 'Whey Protein',
+    emoji: '🥤',
+    badge: 'using',
+    dose: '1 scoop (25g protein) × 2/day',
+    when: '10am + 4pm',
+    note: 'Unflavoured or chocolate. Mix with cold water.',
+    where: 'Myprotein.com.my, Lazada, Burpee.com.my',
+  },
+  {
+    name: 'Creatine Monohydrate',
+    emoji: '⚡',
+    badge: 'using',
+    dose: '5g/day',
+    when: '6:30am with morning protocol',
+    note: 'Mix with water. No loading phase needed — just take daily.',
+    where: 'Myprotein.com.my, Lazada, Burpee.com.my',
+  },
+  {
+    name: 'Electrolytes',
+    emoji: '💧',
+    badge: 'recommended',
+    dose: '1 serving/day',
+    when: 'During or after workout',
+    note: 'Important on keto — helps prevent cramps and fatigue.',
+    where: 'Guardian, Lazada',
+  },
+  {
+    name: 'Vitamin D3 + K2',
+    emoji: '☀️',
+    badge: 'recommended',
+    dose: '2000–4000 IU D3 + 100mcg K2',
+    when: 'With breakfast (fat-soluble)',
+    note: 'Most people in Malaysia are deficient despite sun exposure.',
+    where: 'Guardian, Watson\'s, iHerb',
+  },
+  {
+    name: 'Fish Oil (Omega-3)',
+    emoji: '🐟',
+    badge: 'recommended',
+    dose: '1000–2000mg EPA+DHA/day',
+    when: 'With any meal',
+    note: 'Reduces inflammation, supports joints and heart.',
+    where: 'Guardian, Watson\'s, Lazada',
+  },
+  {
+    name: 'Kopi O (Black Coffee)',
+    emoji: '☕',
+    badge: 'using',
+    dose: '1–2 cups/day',
+    when: '30 min before workout',
+    note: 'Natural pre-workout. No sugar, no creamer on keto.',
+    where: 'Any kopitiam 😄',
+  },
+  {
+    name: 'Magnesium',
+    emoji: '🌙',
+    badge: 'using',
+    dose: '400mg/day',
+    when: '9pm (before bed)',
+    note: 'Helps sleep quality and muscle recovery. Glycinate form preferred.',
+    where: 'Guardian, Watson\'s, Lazada',
+  }
+]
+
+export const skipList = [
+  'Fat burners / thermogenics',
+  'BCAAs (already covered by whey)',
+  'Slimming pills',
+  'Detox teas',
+  'Mass gainers (too many carbs for keto)',
+]
